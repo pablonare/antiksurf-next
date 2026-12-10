@@ -17,7 +17,7 @@
 
     z-index: 0;
 
-    /* background-color: var(--color-black, #000); */
+    background-color: var(--color-black, #ffffff70);
 }
 
 
@@ -63,29 +63,17 @@
 
 @media (max-width: 768px) {
 
-    .content {
-        padding-bottom: 28px;
-    }
-
-
-    .actions {
-        flex-direction: column;
-    }
-
-
-    .actions > * {
-        width: 100%;
-    }
-
-
     .background {
-        object-fit: cover;
+      object-fit: cover;
 
-        object-position: center center;
+      object-position: center center;
+
+       /* margin-top: 80px; */
     }
 
 
     .hero {
+
         height: 70vh
     }
 

@@ -1,7 +1,7 @@
 {
   "metadata": {
-  "title": "Surf Trips en Asilah, Marruecos",
-  "description": "Surf Trips en Asilah, Marruecos con grupos reducidos, guías locales, alojamiento, clases de surf, experiencias culturales y reserva directa con Antik Surf Club."
+    "title": "Surf Trips en Asilah, Marruecos",
+    "description": "Surf Trips en Asilah, Marruecos con grupos reducidos, guías locales, alojamiento, clases de surf, experiencias culturales y reserva directa con Antik Surf Club."
   },
   "hero": {
     "kicker": "Antik Surf Club presenta",
@@ -11,44 +11,84 @@
     "bookNow": "Reservar"
   },
   "upcomingTrips": {
-    "title": "Ver todos los trips",
+    "title": "Próximos Trips",
     "full": "Full",
     "available": "Disponible",
     "bookNow": "Reservar",
     "moreInfo": "Visitar web",
     "buttonViewAll": "Ver todos los trips",
-    "details":{
+    "details": {
       "description": "Una experiencia de surf completa que combina buenas olas, alojamiento confortable, gastronomía local y experiencias auténticas. Surfea, explora y disfruta de cada momento en un grupo reducido de personas con la misma pasión.",
       "description2": "Para cualquier duda o información sobre el viaje, no dudes en contactarnos por WhatsApp.",
       "payNow": "Pagar ahora: 50%",
       "payOnArrival": "Pagar a la llegada: 50%",
-      "location":"Asilah, Marruecos"
+      "location": "Asilah, Marruecos"
     },
     "trips": {
       "trip1": {
-        "alt": "Portada del surf trip del 4 al 7 de septiembre de 2026",
-        "date": "4–7 de septiembre de 2026",
-        "title": "Trip Antik",
-        "price": "Completo"
+        "alt": "Portada del surf trip: 22–25 de enero de 2027",
+        "date": "22–25 de enero",
+        "title": "Trip Antik"
       },
       "trip2": {
-        "alt": "Portada del surf trip del 29 de septiembre al 4 de octubre de 2026",
-        "date": "29 de septiembre – 4 de octubre de 2026",
-        "title": "Trip Antik × It's Only Water"
+        "alt": "Portada del surf trip: 13–15 de marzo de 2027",
+        "date": "13–15 de marzo",
+        "title": "Trip Antik"
       },
       "trip3": {
-        "alt": "Portada del surf trip del 9 al 12 de octubre de 2026",
-        "date": "9–12 de octubre de 2026",
-        "title": "Trip Antik",
-        "price": "545€"
+        "alt": "Portada del surf trip: 25–28 de marzo de 2027",
+        "date": "25–28 de marzo",
+        "title": "Trip Antik"
       },
       "trip4": {
-        "alt": "Portada del surf trip del 4 al 8 de diciembre de 2026",
-        "date": "4–8 de diciembre de 2026",
-        "title": "Trip Antik",
-        "price": "650€ (580€ antes del 1 de octubre)"
+        "alt": "Portada del surf trip: 9–12 de abril de 2027",
+        "date": "9–12 de abril",
+        "title": "Trip Antik"
+      },
+      "trip5": {
+        "alt": "Portada del surf trip: 4–9 de mayo de 2027",
+        "date": "4–9 de mayo",
+        "title": "Trip Antik"
+      },
+      "trip6": {
+        "alt": "Portada del surf trip: 21–24 de mayo de 2027",
+        "date": "21–24 de mayo",
+        "title": "Trip Antik"
+      },
+      "trip7": {
+        "alt": "Portada del surf trip: 25–28 de junio de 2027",
+        "date": "25–28 de junio",
+        "title": "Trip Antik"
+      },
+      "trip8": {
+        "alt": "Portada del surf trip: 10–13 de septiembre de 2027",
+        "date": "10–13 de septiembre",
+        "title": "Trip Antik"
+      },
+      "trip9": {
+        "alt": "Portada del surf trip: 24–27 de septiembre de 2027",
+        "date": "24–27 de septiembre",
+        "title": "Trip Antik"
+      },
+      "trip10": {
+        "alt": "Portada del surf trip: 5–10 de octubre de 2027",
+        "date": "5–10 de octubre",
+        "title": "Trip Antik"
+      },
+      "trip11": {
+        "alt": "Portada del surf trip: 29 de octubre – 1 de noviembre de 2027",
+        "date": "29 de octubre – 1 de noviembre",
+        "title": "Trip Antik"
+      },
+      "trip12": {
+        "alt": "Portada del surf trip: 3–8 de diciembre de 2027",
+        "date": "3–8 de diciembre",
+        "title": "Trip Antik"
       }
-    }
+    },
+    "onlyWaterTrip": "Solo trip de agua",
+    "price": "Antik Trips 565€",
+    "onlyWaterTripsNote": "Its only water trips: precio e información en su web"
   },
   "included": {
     "title": "¿Qué incluye el viaje?",
@@ -71,12 +111,12 @@
     }
   },
   "accommodation": {
-  "title": "Alojamiento",
-  "description": "Nos alojamos en Antik Riad, una encantadora casa tradicional situada a solo 100 metros del surf club. Es el punto de encuentro para los desayunos, planificar las sesiones, descansar después del surf y compartir la experiencia con el grupo.",
-  "image1Alt": "Alojamiento en Antik Riad en Asilah",
-  "image2Alt": "Habitación en Antik Riad",
-  "image3Alt": "Zona común de Antik Riad",
-  "image4Alt": "Terraza de Antik Riad"
+    "title": "Alojamiento",
+    "description": "Nos alojamos en Antik Riad, una encantadora casa tradicional situada a solo 100 metros del surf club. Es el punto de encuentro para los desayunos, planificar las sesiones, descansar después del surf y compartir la experiencia con el grupo.",
+    "image1Alt": "Alojamiento en Antik Riad en Asilah",
+    "image2Alt": "Habitación en Antik Riad",
+    "image3Alt": "Zona común de Antik Riad",
+    "image4Alt": "Terraza de Antik Riad"
   },
   "surfSpots": {
     "title": "Surf Spots",
@@ -96,7 +136,7 @@
     "description2": "Issam de Classic Studio forma parte de nuestro equipo y nos acompaña durante todo el viaje junto a nuestros entrenadores de surf. Capturará los mejores momentos dentro y fuera del agua, para que vuelvas a casa con fotos y vídeos profesionales de un viaje inolvidable.",
     "imageAlt": "Issam de Classic Studio"
   },
-   "discover": {
+  "discover": {
     "title": "Descubre Asilah",
     "description1": "Un tranquilo pueblo atlántico con arte, sabor y mucho carácter.",
     "description2": "Asilah es un pequeño pueblo pesquero situado a solo 45 km de Tánger, donde la vida transcurre a un ritmo más tranquilo. Su medina blanca, sus coloridos murales y sus vistas al océano hacen que sea un lugar que querrás explorar incluso después de salir del agua.",

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import type { StaticImageData } from "next/image";
 import { getTranslations } from "next-intl/server";
 
@@ -31,19 +30,6 @@ export default async function SurftripDetails({
 
   return (
     <div className={styles.wrapper}>
-      <div className={styles.gallery}>
-        <div className={styles.imageWrapper}>
-          <Image
-            src={trip.image}
-            alt={t(trip.alt)}
-            fill
-            className={styles.image}
-            sizes="(max-width: 768px) 90vw, 25vw"
-            priority
-          />
-        </div>
-      </div>
-
       <div className={styles.info}>
 
         <h1 className={styles.title}>

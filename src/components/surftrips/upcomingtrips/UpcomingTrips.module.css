@@ -1,12 +1,19 @@
 .grid {
     margin-top: 2rem;
-
     display: grid;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+}
 
-    grid-template-columns: repeat(5, 1fr);
+.grid li {
+    font-size: 22px;
+}
 
-    gap: 2rem;
-
+.onlyWaterTrip {
+    font-size: 16px;
+    color: var(--color-primary);
+    vertical-align: middle;
 }
 
 .title {
@@ -19,13 +26,17 @@
   color:var(--color-primary);
 }
 
-@media (max-width: 768px) {
+.priceInfo {
+    margin-top: 1.5rem;
+    text-align: left;
+}
 
-    .grid {
-        grid-template-columns: none;
-        grid-auto-flow: column;
-        grid-auto-columns: 70%;
-        overflow-x: auto;
-    }
+.price {
+    font-size: 14px;
+    font-weight: 600;
+}
 
+.onlyWaterTripsLink {
+    color: inherit;
+    text-decoration: underline;
 }

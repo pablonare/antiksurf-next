@@ -1,7 +1,7 @@
 {
   "metadata": {
-  "title": "Surf Trips à Asilah, Maroc",
-  "description": "Surf Trips à Asilah, au Maroc, avec petits groupes, guides locaux, hébergement, cours de surf, expériences culturelles et réservation directe avec Antik Surf Club."
+    "title": "Surf Trips à Asilah, Maroc",
+    "description": "Surf Trips à Asilah, au Maroc, avec petits groupes, guides locaux, hébergement, cours de surf, expériences culturelles et réservation directe avec Antik Surf Club."
   },
   "hero": {
     "kicker": "Antik Surf Club présente",
@@ -11,13 +11,13 @@
     "bookNow": "Réserver"
   },
   "upcomingTrips": {
-    "title": "Voir tous les trips",
+    "title": "Prochains Trips",
     "full": "Full",
     "available": "Disponible",
     "bookNow": "Réserver",
     "moreInfo": "Visiter web",
     "buttonViewAll": "Voir tous les trips",
-    "details":{
+    "details": {
       "description": "Una experiencia de surf completa que combina buenas olas, alojamiento confortable, gastronomía local y experiencias auténticas. Surfea, explora y disfruta de cada momento en un grupo reducido de personas con la misma pasión.",
       "description2": "Pour toute question ou information concernant le voyage, n'hésitez pas à nous contacter via WhatsApp.",
       "payNow": "Payer maintenant : 50%",
@@ -26,33 +26,69 @@
     },
     "trips": {
       "trip1": {
-        "alt": "Couverture du surf trip du 4 au 7 septembre 2026",
-        "date": "4–7 septembre 2026",
-        "title": "Trip Antik",
-        "price": "Full",
-        "meta": "4 jours · Complet"
+        "alt": "Couverture du surf trip : 22–25 janvier 2027",
+        "date": "22–25 janvier",
+        "title": "Trip Antik"
       },
       "trip2": {
-        "alt": "Couverture du surf trip du 29 septembre au 4 octobre 2026",
-        "date": "29 septembre – 4 octobre 2026",
-        "title": "Trip Antik × It's Only Water",
-        "meta": "6 jours · Places disponibles"
+        "alt": "Couverture du surf trip : 13–15 mars 2027",
+        "date": "13–15 mars",
+        "title": "Trip Antik"
       },
       "trip3": {
-        "alt": "Couverture du surf trip du 9 au 12 octobre 2026",
-        "date": "9–12 octobre 2026",
-        "title": "Trip Antik",
-        "price": "545€",
-        "meta": "4 jours · Places disponibles"
+        "alt": "Couverture du surf trip : 25–28 mars 2027",
+        "date": "25–28 mars",
+        "title": "Trip Antik"
       },
       "trip4": {
-        "alt": "Couverture du surf trip du 4 au 8 décembre 2026",
-        "date": "4–8 décembre 2026",
-        "title": "Trip Antik",
-        "price": "650€ (580€ avant le 1er octobre)",
-        "meta": "5 jours · Places disponibles"
+        "alt": "Couverture du surf trip : 9–12 avril 2027",
+        "date": "9–12 avril",
+        "title": "Trip Antik"
+      },
+      "trip5": {
+        "alt": "Couverture du surf trip : 4–9 mai 2027",
+        "date": "4–9 mai",
+        "title": "Trip Antik"
+      },
+      "trip6": {
+        "alt": "Couverture du surf trip : 21–24 mai 2027",
+        "date": "21–24 mai",
+        "title": "Trip Antik"
+      },
+      "trip7": {
+        "alt": "Couverture du surf trip : 25–28 juin 2027",
+        "date": "25–28 juin",
+        "title": "Trip Antik"
+      },
+      "trip8": {
+        "alt": "Couverture du surf trip : 10–13 septembre 2027",
+        "date": "10–13 septembre",
+        "title": "Trip Antik"
+      },
+      "trip9": {
+        "alt": "Couverture du surf trip : 24–27 septembre 2027",
+        "date": "24–27 septembre",
+        "title": "Trip Antik"
+      },
+      "trip10": {
+        "alt": "Couverture du surf trip : 5–10 octobre 2027",
+        "date": "5–10 octobre",
+        "title": "Trip Antik"
+      },
+      "trip11": {
+        "alt": "Couverture du surf trip : 29 octobre – 1er novembre 2027",
+        "date": "29 octobre – 1er novembre",
+        "title": "Trip Antik"
+      },
+      "trip12": {
+        "alt": "Couverture du surf trip : 3–8 décembre 2027",
+        "date": "3–8 décembre",
+        "title": "Trip Antik"
       }
-    }
+    },
+    "onlyWaterTrip": "Trip aquatique uniquement",
+    "price": "Antik Trips 565€",
+    "onlyWaterTripsNote": "Its only water trips : prix et informations sur leur site web"
   },
   "included": {
     "title": "Ce qui est inclus",
@@ -75,12 +111,12 @@
     }
   },
   "accommodation": {
-  "title": "Hébergement",
-  "description": "Nous séjournons à l'Antik Riad, une charmante maison traditionnelle située à seulement 100 mètres du surf club. C'est le lieu de rendez-vous pour les petits-déjeuners, la préparation des sessions, la détente après le surf et le partage de l'expérience avec le groupe.",
-  "image1Alt": "Hébergement à l'Antik Riad à Asilah",
-  "image2Alt": "Chambre à l'Antik Riad",
-  "image3Alt": "Espace commun de l'Antik Riad",
-  "image4Alt": "Terrasse de l'Antik Riad"
+    "title": "Hébergement",
+    "description": "Nous séjournons à l'Antik Riad, une charmante maison traditionnelle située à seulement 100 mètres du surf club. C'est le lieu de rendez-vous pour les petits-déjeuners, la préparation des sessions, la détente après le surf et le partage de l'expérience avec le groupe.",
+    "image1Alt": "Hébergement à l'Antik Riad à Asilah",
+    "image2Alt": "Chambre à l'Antik Riad",
+    "image3Alt": "Espace commun de l'Antik Riad",
+    "image4Alt": "Terrasse de l'Antik Riad"
   },
   "surfSpots": {
     "title": "Surf Spots",

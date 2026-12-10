@@ -11,47 +11,84 @@
     "bookNow": "Book Now"
   },
   "upcomingTrips": {
-    "title": "View All Trips",
+    "title": "Next Trips",
     "full": "Full",
     "available": "Available",
     "bookNow": "Book Now",
     "moreInfo": "Visit Website",
     "buttonViewAll": "View All Trips",
-
-    "details":{
-      "description":"A complete surf experience combining great waves, comfortable accommodation, local food and authentic experiences. Surf, explore and enjoy every moment with a small group of like-minded people.",
+    "details": {
+      "description": "A complete surf experience combining great waves, comfortable accommodation, local food and authentic experiences. Surf, explore and enjoy every moment with a small group of like-minded people.",
       "description2": "If you have any questions or need more information about the trip, feel free to contact us via WhatsApp.",
       "payNow": "Pay now: 50%",
       "payOnArrival": "Pay on arrival: 50%",
-      "location":"Asilah, Morocco"
+      "location": "Asilah, Morocco"
     },
-
     "trips": {
       "trip1": {
-        "alt": "Trip cover for September 4–7, 2026",
-        "date": "September 4–7, 2026",
-        "title": "Trip Antik",
-        "price": "Full"
+        "alt": "Trip cover for January 22–25, 2027",
+        "date": "January 22–25",
+        "title": "Trip Antik"
       },
       "trip2": {
-        "alt": "Trip cover for September 29 – October 4, 2026",
-        "date": "September 29 – October 4, 2026",
-        "title": "Trip Antik × It's Only Water"
+        "alt": "Trip cover for March 13–15, 2027",
+        "date": "March 13–15",
+        "title": "Trip Antik"
       },
       "trip3": {
-        "alt": "Trip cover for October 9–12, 2026",
-        "date": "October 9–12, 2026",
-        "title": "Trip Antik",
-        "price": "545€"
+        "alt": "Trip cover for March 25–28, 2027",
+        "date": "March 25–28",
+        "title": "Trip Antik"
       },
       "trip4": {
-        "alt": "Trip cover for December 4–8, 2026",
-        "date": "December 4–8, 2026",
-        "title": "Trip Antik",
-        "price": "650€ (580€ before October 1)"
+        "alt": "Trip cover for April 9–12, 2027",
+        "date": "April 9–12",
+        "title": "Trip Antik"
+      },
+      "trip5": {
+        "alt": "Trip cover for May 4–9, 2027",
+        "date": "May 4–9",
+        "title": "Trip Antik"
+      },
+      "trip6": {
+        "alt": "Trip cover for May 21–24, 2027",
+        "date": "May 21–24",
+        "title": "Trip Antik"
+      },
+      "trip7": {
+        "alt": "Trip cover for June 25–28, 2027",
+        "date": "June 25–28",
+        "title": "Trip Antik"
+      },
+      "trip8": {
+        "alt": "Trip cover for September 10–13, 2027",
+        "date": "September 10–13",
+        "title": "Trip Antik"
+      },
+      "trip9": {
+        "alt": "Trip cover for September 24–27, 2027",
+        "date": "September 24–27",
+        "title": "Trip Antik"
+      },
+      "trip10": {
+        "alt": "Trip cover for October 5–10, 2027",
+        "date": "October 5–10",
+        "title": "Trip Antik"
+      },
+      "trip11": {
+        "alt": "Trip cover for October 29 – November 1, 2027",
+        "date": "October 29 – November 1",
+        "title": "Trip Antik"
+      },
+      "trip12": {
+        "alt": "Trip cover for December 3–8, 2027",
+        "date": "December 3–8",
+        "title": "Trip Antik"
       }
-
-    }
+    },
+    "onlyWaterTrip": "Water trip only",
+    "price": "Antik Trips 565€",
+    "onlyWaterTripsNote": "Its only water trips: price and information on their website"
   },
   "included": {
     "title": "What's Included",
@@ -74,12 +111,12 @@
     }
   },
   "accommodation": {
-  "title": "Accommodation",
-  "description": "We stay at Antik Riad, a charming traditional house just 100 meters from the surf club. It becomes the meeting point for breakfasts, planning, relaxing after surf sessions and sharing the experience with the group.",
-  "image1Alt": "Accommodation at Antik Riad in Asilah",
-  "image2Alt": "Room at Antik Riad",
-  "image3Alt": "Common area at Antik Riad",
-  "image4Alt": "Terrace at Antik Riad"
+    "title": "Accommodation",
+    "description": "We stay at Antik Riad, a charming traditional house just 100 meters from the surf club. It becomes the meeting point for breakfasts, planning, relaxing after surf sessions and sharing the experience with the group.",
+    "image1Alt": "Accommodation at Antik Riad in Asilah",
+    "image2Alt": "Room at Antik Riad",
+    "image3Alt": "Common area at Antik Riad",
+    "image4Alt": "Terrace at Antik Riad"
   },
   "surfSpots": {
     "title": "Surf Spots",
@@ -93,7 +130,7 @@
     "description2": "Our team is always available to help you choose the best option according to the conditions and your skill level. Lessons take place in the mornings when conditions are best so everyone can practice technique. In the afternoons, it is free surfing time, where you can practice what you have learned and try new things.",
     "imageAlt": "Surf equipment at the club"
   },
-    "studio": {
+  "studio": {
     "title": "Classic Studio",
     "description1": "Capture the experience.",
     "description2": "Issam from Classic Studio is part of our team and joins us throughout the trip alongside our surf coaches. He'll be capturing the best moments in and out of the water, so you'll head home with professional photos and videos of an unforgettable trip.",

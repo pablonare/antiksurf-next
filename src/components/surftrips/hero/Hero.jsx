@@ -26,39 +26,6 @@ export default async function Hero() {
 
       <div className={styles.overlay} />
 
-      <Container>
-        <div className={styles.content}>
-          {/* 
-          <p className="hero-kicker">
-            {t("kicker")}
-          </p>
-
-          <h1 className="hero-title">
-            {t("title")}
-          </h1>
-
-          <p className="hero-subtitle">
-            {t("subtitle")}
-          </p> */}
-
-          {/* <div className={styles.actions}>
-
-            <Button href="#upcoming-trips">
-              {t("viewTrips")}
-            </Button> 
-
-            <Button
-              as="a"
-              href="https://wa.me/212644078565"
-              variant="tertiary"
-            >
-              {t("bookNow")}
-            </Button>
-
-          </div> */}
-
-        </div>
-      </Container>
 
     </section>
   );
