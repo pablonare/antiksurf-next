@@ -112,12 +112,12 @@
   },
   "accommodation": {
     "title": "Alojamiento",
-    "description": "Nos alojamos en Antik Riad, una encantadora casa tradicional situada a solo 100 metros del surf club. Es el punto de encuentro para los desayunos, planificar las sesiones, descansar después del surf y compartir la experiencia con el grupo.",
-    "image1Alt": "Alojamiento en Antik Riad en Asilah",
-    "image2Alt": "Habitación en Antik Riad",
-    "image3Alt": "Zona común de Antik Riad",
-    "image4Alt": "Terraza de Antik Riad",
-    "image5Alt": "Baño de Antik Riad"
+    "description": "Nos alojamos en un riad, una encantadora casa tradicional situada a solo 100 metros del surf club. Es el punto de encuentro para los desayunos, planificar las sesiones, descansar después del surf y compartir la experiencia con el grupo.",
+    "image1Alt": "Alojamiento en Asilah",
+    "image2Alt": "Habitación del riad",
+    "image3Alt": "Zona común del riad",
+    "image4Alt": "Terraza del riad",
+    "image5Alt": "Baño del riad"
   },
   "surfSpots": {
     "title": "Surf Spots",

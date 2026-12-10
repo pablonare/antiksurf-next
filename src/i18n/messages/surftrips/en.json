@@ -112,12 +112,12 @@
   },
   "accommodation": {
     "title": "Accommodation",
-    "description": "We stay at Antik Riad, a charming traditional house just 100 meters from the surf club. It becomes the meeting point for breakfasts, planning, relaxing after surf sessions and sharing the experience with the group.",
-    "image1Alt": "Accommodation at Antik Riad in Asilah",
-    "image2Alt": "Room at Antik Riad",
-    "image3Alt": "Common area at Antik Riad",
-    "image4Alt": "Terrace at Antik Riad",
-    "image5Alt": "Bathroom at Antik Riad"
+    "description": "We stay at a riad, a charming traditional house just 100 meters from the surf club. It becomes the meeting point for breakfasts, planning, relaxing after surf sessions and sharing the experience with the group.",
+    "image1Alt": "Accommodation in Asilah",
+    "image2Alt": "Room at the riad",
+    "image3Alt": "Common area of the riad",
+    "image4Alt": "Riad terrace",
+    "image5Alt": "Riad bathroom"
   },
   "surfSpots": {
     "title": "Surf Spots",
