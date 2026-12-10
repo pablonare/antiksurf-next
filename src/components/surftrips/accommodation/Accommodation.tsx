@@ -9,6 +9,7 @@ import accommodation1 from "../../../assets/images/surftrips/accommodation/accom
 import accommodation2 from "../../../assets/images/surftrips/accommodation/accommodation_2.webp";
 import accommodation3 from "../../../assets/images/surftrips/accommodation/accommodation_3.webp";
 import accommodation4 from "../../../assets/images/surftrips/accommodation/accommodation_4.webp";
+import accommodation5 from "../../../assets/images/surftrips/accommodation/accommodation_5.webp";
 
 
 import styles from "./Accommodation.module.css";
@@ -32,6 +33,10 @@ export default async function Accommodation() {
     {
       src: accommodation4,
       alt: t("image4Alt"),
+    },
+    {
+      src: accommodation5,
+      alt: t("image5Alt"),
     },
   ];
 
