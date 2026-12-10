@@ -4,7 +4,7 @@ import Image from "next/image";
 import Container from "../../../components/ui/Container/Container";
 import Button from "../../../components/ui/Button/Button";
 
-import heroImage from "../../../assets/images/common/surftrips.webp";
+import heroImage from "../../../assets/images/surftrips/hero/trips2027.webp";
 
 import styles from "./Hero.module.css";
 
@@ -28,7 +28,7 @@ export default async function Hero() {
 
       <Container>
         <div className={styles.content}>
-
+          {/* 
           <p className="hero-kicker">
             {t("kicker")}
           </p>
@@ -39,13 +39,13 @@ export default async function Hero() {
 
           <p className="hero-subtitle">
             {t("subtitle")}
-          </p>
+          </p> */}
 
-          <div className={styles.actions}>
+          {/* <div className={styles.actions}>
 
-            {/* <Button href="#upcoming-trips">
+            <Button href="#upcoming-trips">
               {t("viewTrips")}
-            </Button> */}
+            </Button> 
 
             <Button
               as="a"
@@ -55,7 +55,7 @@ export default async function Hero() {
               {t("bookNow")}
             </Button>
 
-          </div>
+          </div> */}
 
         </div>
       </Container>
